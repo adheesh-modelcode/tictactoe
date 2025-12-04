@@ -1,0 +1,112 @@
+{
+  "empty_board": {
+    "description": "Empty board at game start",
+    "board": [
+      ["", "", ""],
+      ["", "", ""],
+      ["", "", ""]
+    ],
+    "current_player": "X",
+    "game_over": false,
+    "winner": null
+  },
+  "x_wins_horizontal": {
+    "description": "X wins with top row",
+    "board": [
+      ["X", "X", "X"],
+      ["O", "O", ""],
+      ["", "", ""]
+    ],
+    "current_player": "O",
+    "game_over": true,
+    "winner": "X"
+  },
+  "o_wins_vertical": {
+    "description": "O wins with middle column",
+    "board": [
+      ["X", "O", "X"],
+      ["X", "O", ""],
+      ["", "O", ""]
+    ],
+    "current_player": "X",
+    "game_over": true,
+    "winner": "O"
+  },
+  "x_wins_diagonal": {
+    "description": "X wins with main diagonal",
+    "board": [
+      ["X", "O", "O"],
+      ["O", "X", ""],
+      ["", "", "X"]
+    ],
+    "current_player": "O",
+    "game_over": true,
+    "winner": "X"
+  },
+  "tie_game": {
+    "description": "Game ends in a tie",
+    "board": [
+      ["X", "O", "X"],
+      ["X", "O", "O"],
+      ["O", "X", "X"]
+    ],
+    "current_player": "O",
+    "game_over": true,
+    "winner": null
+  },
+  "mid_game": {
+    "description": "Game in progress",
+    "board": [
+      ["X", "O", ""],
+      ["", "X", "O"],
+      ["", "", ""]
+    ],
+    "current_player": "X",
+    "game_over": false,
+    "winner": null
+  },
+  "one_move_to_win_x": {
+    "description": "X needs one more move to win",
+    "board": [
+      ["X", "X", ""],
+      ["O", "O", ""],
+      ["", "", ""]
+    ],
+    "current_player": "X",
+    "game_over": false,
+    "winner": null
+  },
+  "anti_diagonal_win_o": {
+    "description": "O wins with anti-diagonal",
+    "board": [
+      ["X", "X", "O"],
+      ["X", "O", ""],
+      ["O", "", ""]
+    ],
+    "current_player": "X",
+    "game_over": true,
+    "winner": "O"
+  },
+  "bottom_row_win_x": {
+    "description": "X wins with bottom row",
+    "board": [
+      ["O", "O", ""],
+      ["", "O", ""],
+      ["X", "X", "X"]
+    ],
+    "current_player": "O",
+    "game_over": true,
+    "winner": "X"
+  },
+  "left_column_win_o": {
+    "description": "O wins with left column",
+    "board": [
+      ["O", "X", "X"],
+      ["O", "X", ""],
+      ["O", "", ""]
+    ],
+    "current_player": "X",
+    "game_over": true,
+    "winner": "O"
+  }
+}
